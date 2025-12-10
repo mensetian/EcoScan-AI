@@ -1,0 +1,8 @@
+{
+  "name": "EcoScan AI",
+  "description": "Una aplicación inteligente para escanear residuos, identificar materiales y encontrar puntos de reciclaje locales o ideas de upcycling.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
